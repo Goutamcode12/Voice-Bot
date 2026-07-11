@@ -1,0 +1,4 @@
+fastrtc[stt,tts]
+ollama
+numpy
+loguru
